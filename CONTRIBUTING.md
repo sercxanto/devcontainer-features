@@ -54,6 +54,8 @@ These hold for every feature here. Breaking one is a bug, not a style choice.
 ./test/shared-agent-config/run-local.sh      # plain Docker; cross-container, migration, Alpine
 ./test/shared-agent-config/run-harness.sh    # standard harness on an isolated copy
 ./test/shared-agent-config/verify-claude-json.sh
+./test/codex-state/run-local.sh             # volume permissions, rebuild and isolation
+./test/codex-state/run-harness.sh
 ```
 
 Never run `devcontainer features test` on `src/` directly: the manifest names
@@ -66,8 +68,8 @@ behaviour without a test that would have caught the old behaviour is
 incomplete.
 
 For what a script cannot show — a real login, a real TUI session, a rebuild in
-VS Code — there is a manual test project: `manual-test/opencode/`. Its README
-lists the steps. One trap: if the published feature is in your
+VS Code — see the manual projects in `manual-test/`, including `opencode/` and
+`codex/`. Their READMEs list the steps. One trap: if the published feature is in your
 `dev.containers.defaultFeatures`, VS Code injects it next to the local copy and
 it wins, including your production volume. Comment it out for the test.
 

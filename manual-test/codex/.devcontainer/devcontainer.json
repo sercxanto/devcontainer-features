@@ -1,0 +1,13 @@
+{
+    "name": "Codex state manual test",
+    "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+    "remoteUser": "vscode",
+    "features": {
+        "./codex-state-local": {}
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": ["openai.chatgpt"]
+        }
+    }
+}
